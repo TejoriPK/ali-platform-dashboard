@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 21:58 PKT",
+ "updated": "2027-01-01 21:59 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -298,6 +298,50 @@
    "today": 0,
    "issue": "Ali khud publish karta hai, Muse login nahi karta.",
    "next": "Naye gigs tayyar karna"
+  }
+ ],
+ "notifications": [
+  {
+   "time": "1 Jan 21:21",
+   "level": "urgent",
+   "title": "VefoGix buyer inquiry pending",
+   "text": "Buyer ka message jawab mang raha hai. Login password reject hai, Ali ko sahi password dena hai ya reset ki ijazat."
+  },
+  {
+   "time": "1 Jan",
+   "level": "urgent",
+   "title": "Zinn Hub order #412072 deadline 2 Jan",
+   "text": "Buyer ne article approve kar diya hai. Techbullion par publish karke live link bhejna baqi hai."
+  },
+  {
+   "time": "1 Jan",
+   "level": "info",
+   "title": "ReputePost 52 sites live",
+   "text": "Aaj 25 nayi sites add huin. Aakhri 10 ki batch jaari hai."
+  },
+  {
+   "time": "31 Dec",
+   "level": "warn",
+   "title": "Adsy account Limited",
+   "text": "Shared IP appeal 949834 review mein hai, 50 sites buyers ko nazar nahi aa rahi."
+  },
+  {
+   "time": "1 Jan",
+   "level": "warn",
+   "title": "iCopify verification pending",
+   "text": "42 sites approved lekin marketplace mein live nahi. Reseller verification ka support jawab awaited."
+  },
+  {
+   "time": "1 Jan",
+   "level": "warn",
+   "title": "Accessily cap full 25/25",
+   "text": "Pehla order ya manual approval par cap 50 hoga, phir master sites add hongi."
+  },
+  {
+   "time": "1 Jan",
+   "level": "info",
+   "title": "Guest Post Live 20 listings review mein",
+   "text": "$20 par resubmit kar diya hai, approval awaited."
   }
  ]
 }
