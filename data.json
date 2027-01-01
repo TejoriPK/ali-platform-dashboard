@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 21:59 PKT",
+ "updated": "2027-01-01 22:00 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -312,6 +312,12 @@
    "level": "urgent",
    "title": "Zinn Hub order #412072 deadline 2 Jan",
    "text": "Buyer ne article approve kar diya hai. Techbullion par publish karke live link bhejna baqi hai."
+  },
+  {
+   "time": "1 Jan 22:00",
+   "level": "warn",
+   "title": "ReputePost aakhri 10 sites retry baqi",
+   "text": "52 sites live verified hain. Aakhri batch (imageflipper se vocal.media) browser rukawat ki wajah se ruk gayi, dobara try hogi."
   },
   {
    "time": "1 Jan",
