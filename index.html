@@ -53,6 +53,8 @@ input{flex:1;min-width:180px;padding:12px;border-radius:10px;border:1px solid #3
 <div class="controls">
 <input id="q" placeholder="Platform search karo…">
 <button class="chip on" data-f="all">Sab</button>
+<button class="chip" data-f="gp">🌐 Guest Post Listing</button>
+<button class="chip" data-f="gig">🛒 Gigs</button>
 <button class="chip" data-f="live">Live walay</button>
 <button class="chip" data-f="pending">Pending walay</button>
 <button class="chip" data-f="issue">Issue walay</button>
@@ -69,12 +71,14 @@ function render(){
  const ps=DATA.platforms;
  document.getElementById('upd').textContent='Last update: '+DATA.updated;
  const S=k=>ps.reduce((a,p)=>a+p[k],0);
- document.getElementById('stats').innerHTML=
-  '<div class="stat blue"><b>'+ps.length+'</b><span>Platforms</span></div>'+
-  '<div class="stat green"><b>'+S('live')+'</b><span>Successful / Live</span></div>'+
-  '<div class="stat amber"><b>'+S('pending')+'</b><span>Pending Review</span></div>'+
-  '<div class="stat red"><b>'+S('rejected')+'</b><span>Reject / Blocked</span></div>'+
-  '<div class="stat blue"><b>+'+S('today')+'</b><span>Aaj Add / Activity</span></div>';
+ const gpAll=ps.filter(p=>p.type!=='Gig'),gigAll=ps.filter(p=>p.type==='Gig');
+ const T=(a,k)=>a.reduce((x,p)=>x+p[k],0);
+ const box=(t,a)=>'<div class="stat blue"><b>'+a.length+'</b><span>'+t+' Platforms</span></div>'+
+  '<div class="stat green"><b>'+T(a,'live')+'</b><span>'+t+' Successful</span></div>'+
+  '<div class="stat amber"><b>'+T(a,'pending')+'</b><span>'+t+' Pending</span></div>'+
+  '<div class="stat red"><b>'+T(a,'rejected')+'</b><span>'+t+' Reject</span></div>'+
+  '<div class="stat blue"><b>+'+T(a,'today')+'</b><span>'+t+' Aaj</span></div>';
+ document.getElementById('stats').innerHTML=box('🌐 Listing',gpAll)+box('🛒 Gigs',gigAll);
  const ns=DATA.notifications||[];
  document.getElementById('ncount').textContent=ns.length;
  document.getElementById('notifs').innerHTML=ns.map(n=>'<div class="nitem '+n.level+'"><span class="ndot"></span><div><b>'+n.title+'</b><p>'+n.text+'</p></div><span class="ntime">'+n.time+'</span></div>').join('')||'<p class="sub">Koi issue message nahi.</p>';
@@ -87,6 +91,8 @@ function render(){
    '<a class="open" href="'+p.url+'" target="_blank" rel="noopener">Platform kholo →</a></div>';};
  const show=ps.filter(p=>{
    if(q&&!p.name.toLowerCase().includes(q))return false;
+   if(FILTER==='gp')return p.type!=='Gig';
+   if(FILTER==='gig')return p.type==='Gig';
    if(FILTER==='live')return p.live>0;
    if(FILTER==='pending')return p.pending>0;
    if(FILTER==='issue')return p.rejected>0||/pending|blocked|review|cap|verification|restricted|login|limit/i.test(p.issue);
