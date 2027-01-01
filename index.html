@@ -57,7 +57,8 @@ input{flex:1;min-width:180px;padding:12px;border-radius:10px;border:1px solid #3
 <button class="chip" data-f="pending">Pending walay</button>
 <button class="chip" data-f="issue">Issue walay</button>
 </div>
-<div class="grid" id="grid"></div>
+<h2>🌐 Guest Post Listing Sites</h2><p class="sub" id="gpSub"></p><div class="grid" id="gridGP"></div>
+<h2>🛒 Gig Platforms</h2><p class="sub" id="gigSub"></p><div class="grid" id="gridGig"></div>
 <p class="foot">Ye tool Muse roz update karta hai — jab bhi kisi platform par listing add, approve ya reject hoti hai, yahan counts aur wajah update ho jati hai. Order/message ki notification Muse har 30 minute check karke chat aur WhatsApp par bhejta hai. Login: session saved ho to seedha dashboard khulega, warna platform login page dikhayega. Passwords is page par nahi hain.</p>
 </main>
 <script>
@@ -78,20 +79,25 @@ function render(){
  document.getElementById('ncount').textContent=ns.length;
  document.getElementById('notifs').innerHTML=ns.map(n=>'<div class="nitem '+n.level+'"><span class="ndot"></span><div><b>'+n.title+'</b><p>'+n.text+'</p></div><span class="ntime">'+n.time+'</span></div>').join('')||'<p class="sub">Koi issue message nahi.</p>';
  const q=document.getElementById('q').value.toLowerCase();
- document.getElementById('grid').innerHTML=ps.filter(p=>{
+ const card=p=>{const done=p.live+p.pending,pct=Math.min(100,Math.round(done/DATA.masterTotal*100));
+   return '<div class="card"><div class="row"><a class="name" href="'+p.url+'" target="_blank" rel="noopener">'+p.name+'</a><span class="type">'+p.type+'</span></div>'+
+   '<div class="counts"><div class="pill p-live"><b>'+p.live+'</b>Successful</div><div class="pill p-pend"><b>'+p.pending+'</b>Pending</div><div class="pill p-rej"><b>'+p.rejected+'</b>Reject</div><div class="pill p-today"><b>+'+p.today+'</b>Aaj</div></div>'+
+   '<div class="bar"><i style="width:'+pct+'%"></i></div><div class="barlbl">Master 65 sites mein se '+done+' lag chuki ('+pct+'%)</div>'+
+   '<p class="issue">'+p.issue+'</p><div class="next">Agla qadam: '+p.next+'</div>'+
+   '<a class="open" href="'+p.url+'" target="_blank" rel="noopener">Platform kholo →</a></div>';};
+ const show=ps.filter(p=>{
    if(q&&!p.name.toLowerCase().includes(q))return false;
    if(FILTER==='live')return p.live>0;
    if(FILTER==='pending')return p.pending>0;
    if(FILTER==='issue')return p.rejected>0||/pending|blocked|review|cap|verification|restricted|login|limit/i.test(p.issue);
    return true;
- }).map(p=>{
-   const done=p.live+p.pending,pct=Math.min(100,Math.round(done/DATA.masterTotal*100));
-   return '<div class="card"><div class="row"><a class="name" href="'+p.url+'" target="_blank" rel="noopener">'+p.name+'</a><span class="type">'+p.type+'</span></div>'+
-   '<div class="counts"><div class="pill p-live"><b>'+p.live+'</b>Successful</div><div class="pill p-pend"><b>'+p.pending+'</b>Pending</div><div class="pill p-rej"><b>'+p.rejected+'</b>Reject</div><div class="pill p-today"><b>+'+p.today+'</b>Aaj</div></div>'+
-   '<div class="bar"><i style="width:'+pct+'%"></i></div><div class="barlbl">Master 65 sites mein se '+done+' lag chuki ('+pct+'%)</div>'+
-   '<p class="issue">'+p.issue+'</p><div class="next">Agla qadam: '+p.next+'</div>'+
-   '<a class="open" href="'+p.url+'" target="_blank" rel="noopener">Platform kholo →</a></div>';
- }).join('')||'<p class="sub">Koi platform nahi mila.</p>';
+ });
+ const gp=show.filter(p=>p.type!=='Gig'),gig=show.filter(p=>p.type==='Gig');
+ const sub=a=>a.length+' platforms • '+a.reduce((x,p)=>x+p.live,0)+' successful • '+a.reduce((x,p)=>x+p.pending,0)+' pending • '+a.reduce((x,p)=>x+p.rejected,0)+' reject • aaj +'+a.reduce((x,p)=>x+p.today,0);
+ document.getElementById('gpSub').textContent=sub(gp);
+ document.getElementById('gigSub').textContent=sub(gig);
+ document.getElementById('gridGP').innerHTML=gp.map(card).join('')||'<p class="sub">Koi platform nahi mila.</p>';
+ document.getElementById('gridGig').innerHTML=gig.map(card).join('')||'<p class="sub">Koi platform nahi mila.</p>';
 }
 document.getElementById('q').addEventListener('input',render);
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');FILTER=c.dataset.f;render();});
