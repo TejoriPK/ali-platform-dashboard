@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ali Atif — Platform Dashboard</title><style>
+body{font-family:system-ui,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}main{max-width:1100px;margin:auto;padding:20px}
+h1{font-size:26px}.sub{color:#94a3b8}input{width:100%;padding:12px;border-radius:10px;border:1px solid #334155;background:#1e293b;color:#fff;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.card{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:16px;color:inherit;text-decoration:none}
+.card:hover{border-color:#38bdf8}.row{display:flex;justify-content:space-between;align-items:center}.badge{font-size:12px;padding:3px 9px;border-radius:99px;background:#334155}
+.live .badge{background:#14532d}.pending .badge{background:#713f12}.blocked .badge{background:#7f1d1d}p{margin:10px 0 4px}small{color:#94a3b8}
+.pin{background:#172554;border:1px solid #2563eb;border-radius:14px;padding:16px;margin:14px 0}.pin a{color:#7dd3fc}
+</style></head><body><main><h1>Ali Atif — Platform Dashboard</h1>
+<p class="sub">Saaray platforms aik jagah, one-click open. Reporting: 65 live, 186 pending, 101 reject/blocked listings (1 Jan 2027). Notifications Muse ka 30-minute watch chat aur WhatsApp par bhejta hai.</p>
+<div class="pin"><b>📌 Master Priority Sites Sheet (65 sites, category ke sath)</b><br><a href="https://docs.google.com/spreadsheets/d/1Z2PM0t1s-pEzQl32ve-NjpwkdA60Z3GqMO0PHq6Bqxs/edit" target="_blank" rel="noopener">Sheet kholo</a></div>
+<input id="q" placeholder="Platform search karo..." oninput="document.querySelectorAll('.card').forEach(c=>c.style.display=c.textContent.toLowerCase().includes(this.value.toLowerCase())?'':'none')">
+<div class="grid"><a class="card live" href="https://reputepost.com" target="_blank" rel="noopener"><div class="row"><b>ReputePost</b><span class="badge">Live</span></div><p>27 live</p><small>Master 65 mein se 38 reh gayi, add jaari</small></a>
+<a class="card live" href="https://zinnhub.com/store/ali-atif-seo/" target="_blank" rel="noopener"><div class="row"><b>Zinn Hub</b><span class="badge">Live</span></div><p>16 gigs live, $30 order in progress</p><small>65-sites gig banana baqi</small></a>
+<a class="card live" href="https://www.seoclerks.com" target="_blank" rel="noopener"><div class="row"><b>SEOClerks</b><span class="badge">Live</span></div><p>10 gigs live</p><small>Cap full</small></a>
+<a class="card live" href="https://dashboard.accessily.com" target="_blank" rel="noopener"><div class="row"><b>Accessily</b><span class="badge">Live</span></div><p>10 live, 15 pending</p><small>Cap 25/25 full</small></a>
+<a class="card live" href="https://publisherbay.com" target="_blank" rel="noopener"><div class="row"><b>PublisherBay</b><span class="badge">Live</span></div><p>1 live, 10 review, 17 better offers</p><small>Alex reply awaited</small></a>
+<a class="card pending" href="https://icopify.co" target="_blank" rel="noopener"><div class="row"><b>iCopify</b><span class="badge">Pending</span></div><p>42 approved</p><small>Verification pending, 23 reh gayi</small></a>
+<a class="card pending" href="https://prnews.io" target="_blank" rel="noopener"><div class="row"><b>PRNEWS.IO</b><span class="badge">Pending</span></div><p>32 submitted</p><small>Specialist awaited, 33 reh gayi</small></a>
+<a class="card pending" href="https://guestpostlive.com" target="_blank" rel="noopener"><div class="row"><b>Guest Post Live</b><span class="badge">Pending</span></div><p>20 pending review $20</p><small>45 reh gayi</small></a>
+<a class="card pending" href="https://prwiz.com" target="_blank" rel="noopener"><div class="row"><b>PRWiz</b><span class="badge">Pending</span></div><p>25 pending</p><small>Vendor review, 40 reh gayi</small></a>
+<a class="card pending" href="https://prposting.com" target="_blank" rel="noopener"><div class="row"><b>PRPosting</b><span class="badge">Pending</span></div><p>10 submitted</p><small>Limit blocked</small></a>
+<a class="card pending" href="https://linkpublishers.com" target="_blank" rel="noopener"><div class="row"><b>Link Publishers</b><span class="badge">Pending</span></div><p>13 pending</p><small>Limit/claimed domains</small></a>
+<a class="card pending" href="https://legiit.com" target="_blank" rel="noopener"><div class="row"><b>Legiit</b><span class="badge">Pending</span></div><p>9 gigs pending approval</p><small>Approval awaited</small></a>
+<a class="card pending" href="https://marketplace.konker.io/dashboard/users/AliAtifSEO" target="_blank" rel="noopener"><div class="row"><b>Konker</b><span class="badge">Pending</span></div><p>8 gigs pending review</p><small>Approval awaited</small></a>
+<a class="card pending" href="https://adbassador.com" target="_blank" rel="noopener"><div class="row"><b>Adbassador</b><span class="badge">Pending</span></div><p>Application review</p><small></small></a>
+<a class="card blocked" href="https://adsy.com" target="_blank" rel="noopener"><div class="row"><b>Adsy</b><span class="badge">Blocked</span></div><p>50 sites, account Limited</p><small>Appeal 949834 review mein</small></a>
+<a class="card blocked" href="https://whitepress.com" target="_blank" rel="noopener"><div class="row"><b>WhitePress</b><span class="badge">Blocked</span></div><p>28 blocked</p><small>Ownership verification</small></a>
+<a class="card blocked" href="https://linkhouse.co" target="_blank" rel="noopener"><div class="row"><b>Linkhouse</b><span class="badge">Blocked</span></div><p>8 awaiting verification</p><small>Ownership verification</small></a>
+<a class="card blocked" href="https://serpzilla.com" target="_blank" rel="noopener"><div class="row"><b>Serpzilla</b><span class="badge">Blocked</span></div><p>12 awaiting verification</p><small>Ownership verification</small></a>
+<a class="card blocked" href="https://collaborator.pro" target="_blank" rel="noopener"><div class="row"><b>Collaborator</b><span class="badge">Blocked</span></div><p>Restricted</p><small>Appeal pending</small></a>
+<a class="card blocked" href="https://getfluence.com" target="_blank" rel="noopener"><div class="row"><b>Getfluence</b><span class="badge">Blocked</span></div><p>Not validated</p><small>Add website disabled</small></a>
+<a class="card blocked" href="https://gpmarketplace.com" target="_blank" rel="noopener"><div class="row"><b>GPMarketplace</b><span class="badge">Blocked</span></div><p>0 listings</p><small>Ownership proof required</small></a>
+<a class="card blocked" href="https://www.vefogix.com" target="_blank" rel="noopener"><div class="row"><b>VefoGix</b><span class="badge">Blocked</span></div><p>Gigs live, buyer inquiry pending</p><small>Login password chahiye</small></a>
+<a class="card blocked" href="https://bazoom.com" target="_blank" rel="noopener"><div class="row"><b>Bazoom</b><span class="badge">Blocked</span></div><p>No account</p><small>Access request on file</small></a>
+<a class="card blocked" href="https://meup.com" target="_blank" rel="noopener"><div class="row"><b>MeUp</b><span class="badge">Blocked</span></div><p>Buyer only</p><small>Publisher reply awaited</small></a>
+<a class="card blocked" href="https://linkitify.com" target="_blank" rel="noopener"><div class="row"><b>Linkitify</b><span class="badge">Blocked</span></div><p>No account</p><small>Site/login issue</small></a>
+<a class="card blocked" href="https://www.peopleperhour.com" target="_blank" rel="noopener"><div class="row"><b>PeoplePerHour</b><span class="badge">Blocked</span></div><p>Stopped</p><small>Paid membership, Ali ne roka</small></a>
+<a class="card live" href="https://www.fiverr.com/aliatif120" target="_blank" rel="noopener"><div class="row"><b>Fiverr</b><span class="badge">Live</span></div><p>Gigs live</p><small>Ali khud publish karta hai</small></a>
+</div>
+<p class="sub">Login: session saved ho to seedha dashboard khulega, warna platform login page dikhayega. Passwords is page par nahi hain.</p>
+</main></body></html>
