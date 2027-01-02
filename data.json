@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 16:36 PKT",
+ "updated": "2027-01-02 17:06 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -21,8 +21,8 @@
    "pending": 0,
    "rejected": 0,
    "today": 3,
-   "issue": "19 gigs live (aaj 2 naye gigs live: cloud stack 15:22, 600-1000 word guest post 15:27). Pehla order #412072 completed, $30 Zinn credit mein move ho gaye. Support ticket 15:43 par log ho gaya hai $30 credit reverse karne ke liye, support reply baqi. Buyer review baqi hai.",
-   "next": "Support reply wait (credit reverse/payout); buyer review/repeat order wait"
+   "issue": "19 gigs live (aaj 2 naye gigs live: cloud stack 15:22, 600-1000 word guest post 15:27). Pehla order #412072 completed, $30 Zinn credit mein hain. Support ne 16:15 par credit wapas earnings mein karne se mana kar diya (Terms 8.6.1/8.21) — $30 sirf Zinn Hub par kharch ho sakta hai (listings promote / services). Ticket #226 jawab na mila to 7 Jan ko band ho jayega. Agle orders ki earnings crypto payout se milengi agar wallet mein move na ki jayen. Buyer review baqi hai.",
+   "next": "Buyer review/repeat order wait; $30 credit ka istemal Ali decide kare"
   },
   {
    "name": "SEOClerks",
@@ -302,10 +302,10 @@
  ],
  "notifications": [
   {
-   "time": "2 Jan 15:43",
+   "time": "2 Jan 16:15",
    "level": "warn",
-   "title": "Zinn Hub support ticket log ho gaya",
-   "text": "$30 Zinn credit reverse karne ki support ticket log ho gayi hai, team jald reply karegi. Buyer review bhi baqi hai."
+   "title": "Zinn Hub support ne $30 credit reverse se mana kar diya",
+   "text": "Support ka jawab aa gaya: $30 Zinn credit wapas earnings/bank mein nahi ho sakta, sirf Zinn Hub par kharch hoga (listings promote ya services). Agle orders ki earnings crypto payout se milengi. Buyer review baqi hai."
   },
   {
    "time": "2 Jan 15:29",
