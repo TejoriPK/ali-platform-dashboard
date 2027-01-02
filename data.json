@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 20:06 PKT",
+ "updated": "2027-01-02 20:10 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -271,11 +271,12 @@
    "type": "Guest Post",
    "url": "https://linkitify.com",
    "live": 0,
-   "pending": 0,
+   "pending": 5,
    "rejected": 0,
-   "today": 0,
-   "issue": "Site timeout / account nahi bana.",
-   "next": "Retry"
+   "today": 5,
+   "issue": "Account ban gaya, profile complete, photo 1 Feb ko lagegi (30 din limit). 5 sites review/moderation mein: techbullion $40, medium/linkedin/vocal $10, kongotech $40.",
+   "next": "Baqi master sites one by one, slots 20/25 baqi. 15 parasite sites ke stats chahiye.",
+   "successful": 0
   },
   {
    "name": "Fiverr",
