@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 06:31 PKT",
+ "updated": "2027-01-02 06:49 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -302,10 +302,10 @@
  ],
  "notifications": [
   {
-   "time": "2 Jan 06:17",
+   "time": "2 Jan 06:48",
    "level": "info",
-   "title": "Legiit 4 gigs fix ho gayin",
-   "text": "Sample laga kar charon gigs dobara publish kar di hain, ab 9 ki 9 pending approval mein hain."
+   "title": "Legiit 8 gigs fix, 9 pending",
+   "text": "Sample laga kar 8 reject gigs dobara publish kar di hain. Ab 9 ki 9 pending admin approval mein hain, 0 reject."
   },
   {
    "time": "1 Jan 21:21",
