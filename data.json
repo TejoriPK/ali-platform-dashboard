@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-02 20:37 PKT",
+ "updated": "2027-01-02 21:07 PKT",
  "masterTotal": 71,
  "platforms": [
   {
    "name": "ReputePost",
    "type": "Guest Post",
    "url": "https://reputepost.com/publisher/websites",
-   "live": 53,
-   "pending": 0,
+   "live": 63,
+   "pending": 1,
    "rejected": 3,
-   "today": 26,
-   "issue": "53 sites approved verified (imageflipper.com aaj add+approved, 50/65 master sites present). 11 master sites baqi hain; linkedin/medium/vocal/hackmd ownership attestation ki wajah se skip hue.",
-   "next": "Baqi 11 master sites add karna"
+   "today": 37,
+   "issue": "63 sites Active/live verified, 1 review mein (zborle.com). Kul 64 websites, 61/65 master sites present. linkedin/medium/vocal/hackmd ownership attestation ki wajah se skip hue, fake ownership nahi kiya. Koi order/message/earning abhi nahi.",
+   "next": "zborle.com approval wait; baqi parasite sites ownership rule ki wajah se blocked"
   },
   {
    "name": "Zinn Hub",
@@ -51,11 +51,11 @@
    "type": "Guest Post",
    "url": "https://publisherbay.com",
    "live": 1,
-   "pending": 8,
+   "pending": 10,
    "rejected": 3,
-   "today": 1,
-   "issue": "rojgarwithankit live hai. linkedin.com $20 par dobara submit, review mein hai. 17 better offers + $35 counter Alex ke paas hai.",
-   "next": "Alex ka reply + linkedin review"
+   "today": 3,
+   "issue": "rojgarwithankit live hai. linkedin.com, medium.com aur vocal.media $20 par review mein hain (4/65 master sites account mein). Baqi 61 sites ke duplicate-switch/add ki request support ko chat + contact form se bhej di hai ($35 general / $45 sensitive, TAT 2 din, 600+ words), confirmation awaited, final price verify karna baqi hai.",
+   "next": "Support confirmation + linkedin/medium/vocal review"
   },
   {
    "name": "iCopify",
@@ -292,6 +292,12 @@
  ],
  "notifications": [
   {
+   "time": "2 Jan 21:07",
+   "level": "info",
+   "title": "ReputePost 63 live, PublisherBay 61 sites switch request gayi",
+   "text": "ReputePost par aakhri 11 master sites add ho gayi hain: 63 sites live, 1 review mein (zborle.com), 61/65 master sites present. PublisherBay par medium.com aur vocal.media review mein hain aur baqi 61 sites ki duplicate-switch request support ko bhej di hai, jawab awaited hai."
+  },
+  {
    "time": "2 Jan 20:36",
    "level": "info",
    "title": "Master sheet 71 sites, Linkitify 26 review mein",
@@ -308,12 +314,6 @@
    "level": "warn",
    "title": "Zinn Hub support ka final jawab: $30 credit convert nahi hoga",
    "text": "Support ne final mana kar diya: $30 Zinn credit wapas earnings/bank mein nahi ho sakta, sirf Zinn Hub par kharch hoga. Agle orders ki earnings crypto payout se milengi. Buyer review baqi hai."
-  },
-  {
-   "time": "2 Jan",
-   "level": "info",
-   "title": "ReputePost 53 sites live",
-   "text": "imageflipper.com add aur approved ho gaya, kul 53 sites live. 11 master sites baqi hain."
   },
   {
    "time": "2 Jan",
@@ -344,12 +344,6 @@
    "level": "info",
    "title": "Legiit 8 gigs fix, 9 pending",
    "text": "Sample laga kar 8 reject gigs dobara publish kar di hain. Ab 9 ki 9 pending admin approval mein hain, 0 reject."
-  },
-  {
-   "time": "1 Jan 22:00",
-   "level": "warn",
-   "title": "ReputePost aakhri 10 sites retry baqi",
-   "text": "52 sites live verified hain. Aakhri batch (imageflipper se vocal.media) browser rukawat ki wajah se ruk gayi, dobara try hogi."
   }
  ]
 }
