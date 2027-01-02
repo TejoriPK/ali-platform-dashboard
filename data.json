@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 18:06 PKT",
+ "updated": "2027-01-02 19:10 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -21,7 +21,7 @@
    "pending": 0,
    "rejected": 0,
    "today": 3,
-   "issue": "19 gigs live. Pehla order #412072 completed, buyer review baqi. $30 Zinn credit sirf Zinn Hub par kharch ho sakta hai. Ad campaign \"Guest Post - 65 Niche Sites\" live hai: $2/day, max CPC $0.15, pehle $5 starter credit (1 Feb expiry) kharch hoga, abhi spend $0.",
+   "issue": "19 gigs live. Pehla order #412072 completed, buyer review baqi. Support ka final jawab (2 Jan 17:56): $30 Zinn credit paisay/bank mein convert nahi hoga, sirf Zinn Hub par kharch hoga; agle orders ki earnings crypto payout se milengi. Ad campaign \"Guest Post - 65 Niche Sites\" active: $2/day, max CPC $0.15, impressions 9, clicks 1, spend $0.15, starter ad credit $4.85 baqi (1 Feb expiry), orders 0.",
    "next": "Ad campaign results + buyer review/repeat order wait"
   },
   {
@@ -291,10 +291,16 @@
  ],
  "notifications": [
   {
-   "time": "2 Jan 17:02",
+   "time": "2 Jan 18:06",
    "level": "info",
-   "title": "Zinn Hub ad campaign live $2/day",
-   "text": "Guest post gig ki ad campaign live hai. Pehle $5 starter credit kharch hoga, phir $30 Zinn credit. Abhi spend $0, buyer review baqi hai."
+   "title": "Zinn Hub ad par pehla click, spend $0.15",
+   "text": "Ad campaign active hai: impressions 9, clicks 1, spend $0.15 ($2/day). Starter ad credit $4.85 baqi hai, buyer review baqi hai. 18:41 check mein koi nayi order/message nahi."
+  },
+  {
+   "time": "2 Jan 17:56",
+   "level": "warn",
+   "title": "Zinn Hub support ka final jawab: $30 credit convert nahi hoga",
+   "text": "Support ne final mana kar diya: $30 Zinn credit wapas earnings/bank mein nahi ho sakta, sirf Zinn Hub par kharch hoga. Agle orders ki earnings crypto payout se milengi. Buyer review baqi hai."
   },
   {
    "time": "2 Jan",
@@ -307,12 +313,6 @@
    "level": "info",
    "title": "PublisherBay linkedin review mein",
    "text": "linkedin.com $20 par submit kar diya hai, review mein hai. rojgarwithankit pehle se live hai."
-  },
-  {
-   "time": "2 Jan 16:15",
-   "level": "warn",
-   "title": "Zinn Hub support ne $30 credit reverse se mana kar diya",
-   "text": "Support ka jawab aa gaya: $30 Zinn credit wapas earnings/bank mein nahi ho sakta, sirf Zinn Hub par kharch hoga (listings promote ya services). Agle orders ki earnings crypto payout se milengi. Buyer review baqi hai."
   },
   {
    "time": "2 Jan 15:29",
