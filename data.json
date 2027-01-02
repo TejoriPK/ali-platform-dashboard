@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 15:17 PKT",
+ "updated": "2027-01-02 15:27 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -17,12 +17,12 @@
    "name": "Zinn Hub",
    "type": "Gig",
    "url": "https://zinnhub.com/store/ali-atif-seo/",
-   "live": 17,
-   "pending": 2,
+   "live": 19,
+   "pending": 0,
    "rejected": 0,
    "today": 3,
-   "issue": "17 gigs live. Pehla order #412072 COMPLETED, $30 mil gaye. Store banner+logo lag gaya, 24 hours open. Gig cover images lag rahi hain.",
-   "next": "Buyer review/repeat order wait"
+   "issue": "19 gigs live, 0 draft. Pehla order completed $30, payout $50 par hoga. Store banner/logo/hours done, gig covers lag gaye.",
+   "next": "Buyer review/repeat order, payout method crypto add karna hai"
   },
   {
    "name": "SEOClerks",
