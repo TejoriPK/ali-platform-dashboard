@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 15:36 PKT",
+ "updated": "2027-01-02 16:06 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -21,8 +21,8 @@
    "pending": 0,
    "rejected": 0,
    "today": 3,
-   "issue": "19 gigs live, 0 draft. Pehla order completed $30, payout $50 par hoga. Store banner/logo/hours done, gig covers lag gaye.",
-   "next": "Buyer review/repeat order, payout method crypto add karna hai"
+   "issue": "19 gigs live (aaj 2 naye gigs live: cloud stack 15:22, 600-1000 word guest post 15:27). Pehla order #412072 completed, $30 earnings 15:29 par Zinn credit mein move ho gaye (spendable credit, bank payout nahi dikha). Buyer review baqi hai.",
+   "next": "Buyer review/repeat order wait; Zinn credit se bank payout ka tareeqa check karna hai"
   },
   {
    "name": "SEOClerks",
@@ -301,6 +301,12 @@
   }
  ],
  "notifications": [
+  {
+   "time": "2 Jan 15:29",
+   "level": "info",
+   "title": "Zinn Hub $30 Zinn credit mein, 2 gigs live",
+   "text": "Order #412072 ke $30 earnings Zinn credit (spendable) mein move ho gaye, bank payout nahi dikha. Aaj 2 naye gigs live hue, kul 19 gigs live. Buyer review baqi hai."
+  },
   {
    "time": "2 Jan 15:15",
    "level": "info",
