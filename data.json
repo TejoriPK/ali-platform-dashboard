@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-02 17:06 PKT",
+ "updated": "2027-01-02 17:36 PKT",
  "masterTotal": 65,
  "platforms": [
   {
    "name": "ReputePost",
    "type": "Guest Post",
    "url": "https://reputepost.com/publisher/websites",
-   "live": 52,
+   "live": 53,
    "pending": 0,
    "rejected": 3,
-   "today": 25,
-   "issue": "52 sites approved verified. Aakhri 10 master sites add karna browser mein ruk raha hai.",
-   "next": "10 sites add (live session)"
+   "today": 26,
+   "issue": "53 sites approved verified (imageflipper.com aaj add+approved, 50/65 master sites present). 11 master sites baqi hain; linkedin/medium/vocal/hackmd ownership attestation ki wajah se skip hue.",
+   "next": "Baqi 11 master sites add karna"
   },
   {
    "name": "Zinn Hub",
@@ -21,8 +21,8 @@
    "pending": 0,
    "rejected": 0,
    "today": 3,
-   "issue": "19 gigs live (aaj 2 naye gigs live: cloud stack 15:22, 600-1000 word guest post 15:27). Pehla order #412072 completed, $30 Zinn credit mein hain. Support ne 16:15 par credit wapas earnings mein karne se mana kar diya (Terms 8.6.1/8.21) — $30 sirf Zinn Hub par kharch ho sakta hai (listings promote / services). Ticket #226 jawab na mila to 7 Jan ko band ho jayega. Agle orders ki earnings crypto payout se milengi agar wallet mein move na ki jayen. Buyer review baqi hai.",
-   "next": "Buyer review/repeat order wait; $30 credit ka istemal Ali decide kare"
+   "issue": "19 gigs live. Pehla order #412072 completed, buyer review baqi. $30 Zinn credit sirf Zinn Hub par kharch ho sakta hai. Ad campaign \"Guest Post - 65 Niche Sites\" live hai: $2/day, max CPC $0.15, pehle $5 starter credit (1 Feb expiry) kharch hoga, abhi spend $0.",
+   "next": "Ad campaign results + buyer review/repeat order wait"
   },
   {
    "name": "SEOClerks",
@@ -51,11 +51,11 @@
    "type": "Guest Post",
    "url": "https://publisherbay.com",
    "live": 1,
-   "pending": 7,
+   "pending": 8,
    "rejected": 3,
-   "today": 0,
-   "issue": "medium/linkedin accept nahi, apkek gambling content par reject. 17 better offers + $35 counter Alex ke paas hai.",
-   "next": "Alex ka reply"
+   "today": 1,
+   "issue": "rojgarwithankit live hai. linkedin.com $20 par dobara submit, review mein hai. 17 better offers + $35 counter Alex ke paas hai.",
+   "next": "Alex ka reply + linkedin review"
   },
   {
    "name": "iCopify",
@@ -65,7 +65,7 @@
    "pending": 42,
    "rejected": 15,
    "today": 0,
-   "issue": "42 approved lekin verification pending (reseller hain, contributor screenshot nahi). 15 parasite sites already-on-platform reject.",
+   "issue": "42 websites total, sirf medium.com marketplace mein verified hai, baqi ownership verification pending (reseller hain). 15 parasite sites already-on-platform reject.",
    "next": "Support ka reseller verification jawab + baqi 23 add"
   },
   {
@@ -120,8 +120,8 @@
    "pending": 13,
    "rejected": 0,
    "today": 0,
-   "issue": "Kuch domains pehle se claimed hain, duplicate nahi lagta.",
-   "next": "Jahan allowed ho wahan add"
+   "issue": "13 pending, 13-website cap full hai. Limit increase request submit ho gayi hai, jawab awaited. Kuch domains pehle se claimed hain.",
+   "next": "Limit increase ka jawab"
   },
   {
    "name": "Legiit",
@@ -164,7 +164,7 @@
    "pending": 45,
    "rejected": 3,
    "today": 0,
-   "issue": "Account Limited: shared IP par 4 users detect hue. Appeal 949834 review mein. 3 sites reject: techsslaash, irfanviewlite, newstajainfo.",
+   "issue": "Account Limited/restricted: 50 platforms (45 approved, 3 rejected), sirf 25/65 master sites present. Shared-IP appeal 949834 review mein hai, missing sites add nahi huin.",
    "next": "Appeal decision"
   },
   {
@@ -302,6 +302,24 @@
  ],
  "notifications": [
   {
+   "time": "2 Jan 17:02",
+   "level": "info",
+   "title": "Zinn Hub ad campaign live $2/day",
+   "text": "Guest post gig ki ad campaign live hai. Pehle $5 starter credit kharch hoga, phir $30 Zinn credit. Abhi spend $0, buyer review baqi hai."
+  },
+  {
+   "time": "2 Jan",
+   "level": "info",
+   "title": "ReputePost 53 sites live",
+   "text": "imageflipper.com add aur approved ho gaya, kul 53 sites live. 11 master sites baqi hain."
+  },
+  {
+   "time": "2 Jan",
+   "level": "info",
+   "title": "PublisherBay linkedin review mein",
+   "text": "linkedin.com $20 par submit kar diya hai, review mein hai. rojgarwithankit pehle se live hai."
+  },
+  {
    "time": "2 Jan 16:15",
    "level": "warn",
    "title": "Zinn Hub support ne $30 credit reverse se mana kar diya",
@@ -342,24 +360,6 @@
    "level": "info",
    "title": "ReputePost 52 sites live",
    "text": "Aaj 25 nayi sites add huin. Aakhri 10 ki batch jaari hai."
-  },
-  {
-   "time": "31 Dec",
-   "level": "warn",
-   "title": "Adsy account Limited",
-   "text": "Shared IP appeal 949834 review mein hai, 50 sites buyers ko nazar nahi aa rahi."
-  },
-  {
-   "time": "1 Jan",
-   "level": "warn",
-   "title": "iCopify verification pending",
-   "text": "42 sites approved lekin marketplace mein live nahi. Reseller verification ka support jawab awaited."
-  },
-  {
-   "time": "1 Jan",
-   "level": "warn",
-   "title": "Accessily cap full 25/25",
-   "text": "Pehla order ya manual approval par cap 50 hoga, phir master sites add hongi."
   }
  ]
 }
