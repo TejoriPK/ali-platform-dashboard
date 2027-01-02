@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 17:36 PKT",
+ "updated": "2027-01-02 17:45 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -276,17 +276,6 @@
    "today": 0,
    "issue": "Site timeout / account nahi bana.",
    "next": "Retry"
-  },
-  {
-   "name": "PeoplePerHour",
-   "type": "Gig",
-   "url": "https://www.peopleperhour.com",
-   "live": 0,
-   "pending": 0,
-   "rejected": 0,
-   "today": 0,
-   "issue": "Paid membership lazmi hai, Ali ne rok diya.",
-   "next": "Stopped"
   },
   {
    "name": "Fiverr",
