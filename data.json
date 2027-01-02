@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 06:11 PKT",
+ "updated": "2027-01-02 06:31 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -128,11 +128,11 @@
    "type": "Gig",
    "url": "https://legiit.com",
    "live": 0,
-   "pending": 5,
-   "rejected": 4,
+   "pending": 9,
+   "rejected": 0,
    "today": 1,
-   "issue": "4 gigs reject: Sample Deliverable nahi laga tha (Cloud Stack, Forum, Podcast, Social Sharing). Sample laga kar dobara publish karna hai. Baqi 5 pending approval.",
-   "next": "Sample laga kar 4 gigs dobara publish"
+   "issue": "9 gigs admin approval mein hain. 4 reject hui theen sample na honay par, sample laga kar dobara publish kar diya. Pehle customer tak marketplace mein hidden.",
+   "next": "Approval wait"
   },
   {
    "name": "Konker",
@@ -302,10 +302,10 @@
  ],
  "notifications": [
   {
-   "time": "2 Jan 05:52",
-   "level": "warn",
-   "title": "Legiit 4 gigs reject",
-   "text": "Sample Deliverable na honay par Cloud Stack, Forum, Podcast aur Social Sharing gigs reject. Sample tayyar, dobara publish karna hai."
+   "time": "2 Jan 06:17",
+   "level": "info",
+   "title": "Legiit 4 gigs fix ho gayin",
+   "text": "Sample laga kar charon gigs dobara publish kar di hain, ab 9 ki 9 pending approval mein hain."
   },
   {
    "time": "1 Jan 21:21",
