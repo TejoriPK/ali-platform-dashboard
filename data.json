@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 16:06 PKT",
+ "updated": "2027-01-02 16:36 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -21,8 +21,8 @@
    "pending": 0,
    "rejected": 0,
    "today": 3,
-   "issue": "19 gigs live (aaj 2 naye gigs live: cloud stack 15:22, 600-1000 word guest post 15:27). Pehla order #412072 completed, $30 earnings 15:29 par Zinn credit mein move ho gaye (spendable credit, bank payout nahi dikha). Buyer review baqi hai.",
-   "next": "Buyer review/repeat order wait; Zinn credit se bank payout ka tareeqa check karna hai"
+   "issue": "19 gigs live (aaj 2 naye gigs live: cloud stack 15:22, 600-1000 word guest post 15:27). Pehla order #412072 completed, $30 Zinn credit mein move ho gaye. Support ticket 15:43 par log ho gaya hai $30 credit reverse karne ke liye, support reply baqi. Buyer review baqi hai.",
+   "next": "Support reply wait (credit reverse/payout); buyer review/repeat order wait"
   },
   {
    "name": "SEOClerks",
@@ -302,6 +302,12 @@
  ],
  "notifications": [
   {
+   "time": "2 Jan 15:43",
+   "level": "warn",
+   "title": "Zinn Hub support ticket log ho gaya",
+   "text": "$30 Zinn credit reverse karne ki support ticket log ho gayi hai, team jald reply karegi. Buyer review bhi baqi hai."
+  },
+  {
    "time": "2 Jan 15:29",
    "level": "info",
    "title": "Zinn Hub $30 Zinn credit mein, 2 gigs live",
@@ -354,12 +360,6 @@
    "level": "warn",
    "title": "Accessily cap full 25/25",
    "text": "Pehla order ya manual approval par cap 50 hoga, phir master sites add hongi."
-  },
-  {
-   "time": "1 Jan",
-   "level": "info",
-   "title": "Guest Post Live 20 listings review mein",
-   "text": "$20 par resubmit kar diya hai, approval awaited."
   }
  ]
 }
