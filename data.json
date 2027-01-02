@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 06:49 PKT",
+ "updated": "2027-01-02 08:22 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -10,19 +10,19 @@
    "pending": 0,
    "rejected": 3,
    "today": 25,
-   "issue": "medium/linkedin/hackmd reject (parasite sites yahan nahi chaltay). Baqi 13 master sites ki aakhri batch jaari hai.",
-   "next": "Aakhri batch complete karna"
+   "issue": "52 sites approved verified. Aakhri 10 master sites add karna browser mein ruk raha hai.",
+   "next": "10 sites add (live session)"
   },
   {
    "name": "Zinn Hub",
    "type": "Gig",
    "url": "https://zinnhub.com/store/ali-atif-seo/",
-   "live": 16,
+   "live": 17,
    "pending": 2,
    "rejected": 0,
-   "today": 2,
-   "issue": "$30 order #412072 in progress, deadline 2 Jan. 65-sites gig banana baqi.",
-   "next": "Article publish + live link buyer ko"
+   "today": 3,
+   "issue": "17 gigs live, naya 65-sites gig live ho gaya. Order #412072 deadline aaj 11:15 PKT, live link baqi.",
+   "next": "Order deliver karo"
   },
   {
    "name": "SEOClerks",
@@ -238,11 +238,11 @@
    "type": "Gig",
    "url": "https://www.vefogix.com",
    "live": 21,
-   "pending": 0,
+   "pending": 1,
    "rejected": 0,
    "today": 0,
-   "issue": "Buyer inquiry pending hai lekin login password reject ho chuka hai. Sahi password chahiye.",
-   "next": "Ali password de / reset ijazat"
+   "issue": "21 gigs approved/live, 1 draft. Buyer Malik_Sohail ko reply + clarification bhej diya, jawab ka wait.",
+   "next": "Buyer reply wait"
   },
   {
    "name": "Bazoom",
@@ -302,16 +302,22 @@
  ],
  "notifications": [
   {
+   "time": "2 Jan 11:15 deadline",
+   "level": "urgent",
+   "title": "Zinn Hub order deadline aaj 11:15",
+   "text": "Order #412072 techbullion par publish karke live link bhejna hai, abhi baqi hai."
+  },
+  {
+   "time": "2 Jan 08:22",
+   "level": "info",
+   "title": "Zinn Hub 65-sites gig live",
+   "text": "Naya gig live ho gaya hai, 17 gigs live. VefoGix buyer Malik_Sohail ko reply bhi bhej diya hai."
+  },
+  {
    "time": "2 Jan 06:48",
    "level": "info",
    "title": "Legiit 8 gigs fix, 9 pending",
    "text": "Sample laga kar 8 reject gigs dobara publish kar di hain. Ab 9 ki 9 pending admin approval mein hain, 0 reject."
-  },
-  {
-   "time": "1 Jan 21:21",
-   "level": "urgent",
-   "title": "VefoGix buyer inquiry pending",
-   "text": "Buyer ka message jawab mang raha hai. Login password reject hai, Ali ko sahi password dena hai ya reset ki ijazat."
   },
   {
    "time": "1 Jan",
