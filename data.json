@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 08:22 PKT",
+ "updated": "2027-01-02 15:15 PKT",
  "masterTotal": 65,
  "platforms": [
   {
@@ -21,8 +21,8 @@
    "pending": 2,
    "rejected": 0,
    "today": 3,
-   "issue": "17 gigs live, naya 65-sites gig live ho gaya. Order #412072 deadline aaj 11:15 PKT, live link baqi.",
-   "next": "Order deliver karo"
+   "issue": "17 gigs live. Pehla order #412072 COMPLETED, $30 mil gaye. Store banner+logo lag gaya, 24 hours open. Gig cover images lag rahi hain.",
+   "next": "Buyer review/repeat order wait"
   },
   {
    "name": "SEOClerks",
@@ -302,10 +302,10 @@
  ],
  "notifications": [
   {
-   "time": "2 Jan 11:15 deadline",
-   "level": "urgent",
-   "title": "Zinn Hub order deadline aaj 11:15",
-   "text": "Order #412072 techbullion par publish karke live link bhejna hai, abhi baqi hai."
+   "time": "2 Jan 15:15",
+   "level": "info",
+   "title": "Zinn Hub order completed $30",
+   "text": "Order #412072 complete, paisay mil gaye. Store banner/logo/hours done, gig images lag rahi hain. Legiit 9 pending, VefoGix buyer reply gaya."
   },
   {
    "time": "2 Jan 08:22",
@@ -318,12 +318,6 @@
    "level": "info",
    "title": "Legiit 8 gigs fix, 9 pending",
    "text": "Sample laga kar 8 reject gigs dobara publish kar di hain. Ab 9 ki 9 pending admin approval mein hain, 0 reject."
-  },
-  {
-   "time": "1 Jan",
-   "level": "urgent",
-   "title": "Zinn Hub order #412072 deadline 2 Jan",
-   "text": "Buyer ne article approve kar diya hai. Techbullion par publish karke live link bhejna baqi hai."
   },
   {
    "time": "1 Jan 22:00",
