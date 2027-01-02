@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02 20:26 PKT",
- "masterTotal": 65,
+ "updated": "2027-01-02 20:37 PKT",
+ "masterTotal": 71,
  "platforms": [
   {
    "name": "ReputePost",
@@ -292,6 +292,12 @@
  ],
  "notifications": [
   {
+   "time": "2 Jan 20:36",
+   "level": "info",
+   "title": "Master sheet 71 sites, Linkitify 26 review mein",
+   "text": "9 parasite sites ($10 each) master sheet mein add ho gayi hain, kul 71 sites har platform par list karni hain. Linkitify par 26 sites review/moderation mein hain, slots full 25/25. Koi naya order ya buyer message nahi aaya."
+  },
+  {
    "time": "2 Jan 18:06",
    "level": "info",
    "title": "Zinn Hub ad par pehla click, spend $0.15",
@@ -344,12 +350,6 @@
    "level": "warn",
    "title": "ReputePost aakhri 10 sites retry baqi",
    "text": "52 sites live verified hain. Aakhri batch (imageflipper se vocal.media) browser rukawat ki wajah se ruk gayi, dobara try hogi."
-  },
-  {
-   "time": "1 Jan",
-   "level": "info",
-   "title": "ReputePost 52 sites live",
-   "text": "Aaj 25 nayi sites add huin. Aakhri 10 ki batch jaari hai."
   }
  ]
 }
